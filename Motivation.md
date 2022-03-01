@@ -1,8 +1,0 @@
-Die Pandemiebekämpfung lässt sich durch intuitiv zu verstehende und robuste epidemiologische Modelle erleichtern. Eine realitätsnahe Modellierung der Pandemie kann als effektives Hilfsmittel zum besseren Verständnis, zur verlässlichen Vorhersage und zur Ausarbeitung von verschiedenen Szenarien dienen. Die inhärente komplexe Natur einer Pandemie erschwert diese Aufgabe deutlich und macht klar, dass einfache Modelle wie das [SIR-Modell](https://de.wikipedia.org/wiki/SIR-Modell) nicht ausreichend sind. 
-
-Zwar wurden bereits in vorhergehenden Arbeiten [5, 6, 7] Varianten des SEIR-Modells, die eine robustere mathematische Modellierung der COVID-19 Pandemie ermöglichen, vorgestellt, allerdings weichen die Ergebnisse oft noch signifikant von der Relität der Pandemieentwicklung ab. 
-Eine oder mehrere Gruppierungen nach Alter, Quarantäne, Impfstatus, Schwere der Erkrankung und die Möglichkeit der erneuten Infizierung werden häufig nicht betrachtet.
-
-Eine Betrachtung der Lokalitäten der Ansteckungen und örtliche Verbreitung des Virus kann außerdem zu einer realitätsnäheren Modellierung führen. Dies ist insbesondere bei der Visualisierung des Ansteckungsverlaufs hilfreich, die im Rahmen der Aufklärungsarbeit zum Ansteckungspotential des Virus großes Potential verspricht.
-
-Aufgrund der fehlenden Betrachtungen und damit einhergehenden Abweichung von der reellen Entwicklung der COVID-19 Pandemieentwicklung, sinkt der Nutzen, den die bestehenden Modelle aus [5, 6, 7] in der Pandemiebekämpfung haben.
