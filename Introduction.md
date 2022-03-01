@@ -21,7 +21,7 @@ Eine Betrachtung der Lokalitäten der Ansteckungen und örtliche Verbreitung des
 Aufgrund der fehlenden Betrachtungen und damit einhergehenden Abweichung von der reellen Entwicklung der COVID-19 Pandemieentwicklung, sinkt der Nutzen, den die bestehenden Modelle aus [5, 6, 7] in der Pandemiebekämpfung haben.
 
 
-# Beitrag
+# Contribution
 
 Das in dieser Arbeit zur Berechnung und Veranschaulichung der Pandemieentwicklung verwendete Modell wird mit  MVSE^2I^3Q^3RD bezeichnet.
 
